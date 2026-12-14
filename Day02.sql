@@ -1,18 +1,3 @@
-/*
-  Day 2 - Mapping, SQL statements, creating DB
-  Mapping Case 1 (Company) from day 1 into tables.
-  This DB (CompanyDB) is the one I use in the rest of the days, so run this file first.
-
-  Mapping steps I followed:
-   1- strong entities -> tables (Employee, Department, Project)
-   2- weak entity Dependent -> table, PK = owner PK + partial key (Dependent_Name)
-   3- 1:1 manages -> manager SSN + hire date inside Department (total side)
-   4- 1:N works for / controls / supervise -> FK on the N side
-   5- M:N works on -> new table Works_On, composite PK + Hours
-   6- multi-valued dept locations -> new table Dept_Locations
-   7- unary supervise -> SuperSSN FK on the same table
-*/
-
 CREATE DATABASE CompanyDB;
 GO
 USE CompanyDB;

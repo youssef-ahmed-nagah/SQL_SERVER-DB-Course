@@ -1,16 +1,3 @@
-/*
-  Day 1 - DB Design, ERD
-  Case 2 (ITI) from the lab, turned into tables so I can see the ERD in SQL Server.
-
-  Entities  : Student, Department, Instructor, Course, Topic
-  Relations : Student  - Department  (M:1)
-              Student  - Course      (M:N)  + grade
-              Instructor - Department (M:1) works in
-              Instructor - Department (1:1) manages + hiring date
-              Instructor - Course    (M:N)  + evaluation
-              Course   - Topic       (M:1)
-*/
-
 CREATE DATABASE ITI_DB;
 GO
 USE ITI_DB;

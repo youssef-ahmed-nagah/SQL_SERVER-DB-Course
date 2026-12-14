@@ -1,7 +1,3 @@
-/*
-  Day 9 - Stored procedures, Triggers, OUTPUT clause, XML (FOR XML / OPENXML)
-  uses CompanyDB
-*/
 USE CompanyDB;
 GO
 

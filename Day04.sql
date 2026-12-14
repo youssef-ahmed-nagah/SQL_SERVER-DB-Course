@@ -1,7 +1,3 @@
-/*
-  Day 4 - Aggregate functions, GROUP BY / HAVING, Subqueries, UNION family, EERD
-  uses CompanyDB
-*/
 USE CompanyDB;
 GO
 

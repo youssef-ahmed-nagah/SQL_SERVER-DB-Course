@@ -1,8 +1,3 @@
-/*
-  Day 7 - Variables, dynamic SQL, IF / WHILE / TRY CATCH, batch & transaction,
-          built in functions, user defined functions
-  uses CompanyDB
-*/
 USE CompanyDB;
 GO
 

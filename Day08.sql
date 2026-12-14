@@ -1,8 +1,3 @@
-/*
-  Day 8 - Indexes, system DBs, temp tables, ROLLUP / CUBE / GROUPING SETS,
-          PIVOT / UNPIVOT, Views, MERGE
-  uses CompanyDB
-*/
 USE CompanyDB;
 GO
 

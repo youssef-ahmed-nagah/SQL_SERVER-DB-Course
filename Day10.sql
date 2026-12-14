@@ -1,9 +1,3 @@
-/*
-  Day 10 - Cursors, Backup & Restore, SQL Agent job, Identity insert, insert types,
-           BULK INSERT, Snapshot, SQL CLR
-  uses CompanyDB + a test DB for backups
-  NOTE: folder D:\SQLData must exist (same one from day 6)
-*/
 USE CompanyDB;
 GO
 

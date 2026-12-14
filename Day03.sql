@@ -1,7 +1,3 @@
-/*
-  Day 3 - Joins, string functions, LIKE, Normalization
-  uses CompanyDB (day 2 file)
-*/
 USE CompanyDB;
 GO
 
